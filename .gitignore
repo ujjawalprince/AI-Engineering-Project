@@ -1,4 +1,14 @@
+# Python environment
 .venv/
-.env
 __pycache__/
 *.pyc
+
+# API keys and secrets
+.env
+.env.*
+
+# ChromaDB database
+Day-3/chroma_db/
+
+# Logs
+*.log
