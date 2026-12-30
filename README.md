@@ -1,11 +1,5 @@
 # AI Engineering Project | 5-Day Learning Journey
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/LLM-Google%20Gemini-orange](https://img.shields.io/badge/LLM-Google%20Gemini-orange)" />   \<img src="[https://img.shields.io/badge/RAG-ChromaDB-green](https://img.shields.io/badge/RAG-ChromaDB-green)" />   \<img src="[https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi)" />   \<img src="[https://img.shields.io/badge/Observability-Langfuse-purple](https://img.shields.io/badge/Observability-Langfuse-purple)" />   \<img src="[https://img.shields.io/badge/Container-Docker-blue?logo=docker](https://img.shields.io/badge/Container-Docker-blue?logo=docker)" /> \</p>
-
-\<p align="center">   \<b>From Python Fundamentals to Building and Deploying AI-Powered Applications\</b> \</p>
-
----
-
 ## Overview
 
 Welcome to my **AI Engineering Learning Journey**!
@@ -245,10 +239,6 @@ docker ps
 ```
 
 ### Published Docker Image
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Docker%20Hub-Published-2496ED?logo=docker&logoColor=white](https://img.shields.io/badge/Docker%20Hub-Published-2496ED?logo=docker\&logoColor=white)" />
-\</p>
 
 **Repository:** `ujawalprince/document-qa-agent`
 
