@@ -1,328 +1,379 @@
-# AI Engineering – 5-Day Hands-on Learning Project
+# AI Engineering Project | 5-Day Learning Journey
 
-<p align="center">
-  <strong>From LLM Fundamentals to AI Agents and MCP Integration</strong>
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/LLM-Google%20Gemini-orange](https://img.shields.io/badge/LLM-Google%20Gemini-orange)" />   \<img src="[https://img.shields.io/badge/RAG-ChromaDB-green](https://img.shields.io/badge/RAG-ChromaDB-green)" />   \<img src="[https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi)" />   \<img src="[https://img.shields.io/badge/Observability-Langfuse-purple](https://img.shields.io/badge/Observability-Langfuse-purple)" />   \<img src="[https://img.shields.io/badge/Container-Docker-blue?logo=docker](https://img.shields.io/badge/Container-Docker-blue?logo=docker)" /> \</p>
 
-## Project Overview
+\<p align="center">   \<b>From Python Fundamentals to Building and Deploying AI-Powered Applications\</b> \</p>
 
-This repository documents a practical, hands-on learning journey based on the **AI Engineering – 5-Day Self-Study Guide**.
+---
 
-The project focuses on understanding Large Language Models (LLMs), building Python-based AI applications, implementing prompt engineering, developing AI agents, integrating external tools, and working with Model Context Protocol (MCP).
+## Overview
 
-The objective is to understand how AI applications work internally and implement the concepts through practical exercises using Python and the Google Gemini API.
+Welcome to my **AI Engineering Learning Journey**!
 
-## Learning Objectives
+This repository showcases a hands-on 5-day learning journey focused on understanding and implementing modern AI Engineering concepts.
 
-- Understand Large Language Models and Generative AI.
-- Integrate LLMs into Python applications.
-- Work with Gemini API and token usage.
-- Implement prompt engineering techniques.
-- Generate and validate structured LLM outputs.
-- Build reusable LLM clients.
-- Understand AI Agents and Function Calling.
-- Implement an Agent Loop from scratch.
-- Integrate external tools using Python.
-- Understand MCP architecture and communication.
-- Complete a practical AI Engineering capstone project.
+The project progresses from Python and Large Language Model fundamentals to Retrieval-Augmented Generation (RAG), AI Agents, evaluation, observability, and containerized deployment.
+
+The final deliverable is an AI-powered **Document Q&A Agent** that combines Gemini, ChromaDB, FastAPI, Langfuse, and Docker into an end-to-end application.
+
+## AI Engineering Architecture – Learning Journey
+
+```mermaid
+flowchart TD
+    A["Day 1<br/>Python & LLM Fundamentals"]
+    B["Day 2<br/>LLM & Prompt Engineering"]
+    C["Day 3<br/>Embeddings & RAG"]
+    D["Day 4<br/>AI Agents & Evaluation"]
+    E["Day 5<br/>Capstone & Deployment"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+
+    E --> F["Production-Oriented<br/>AI Application"]
+
+    style A fill:#dbeafe,stroke:#2563eb,color:#172554
+    style B fill:#ede9fe,stroke:#7c3aed,color:#3b0764
+    style C fill:#dcfce7,stroke:#16a34a,color:#14532d
+    style D fill:#fef3c7,stroke:#d97706,color:#78350f
+    style E fill:#cffafe,stroke:#0891b2,color:#164e63
+    style F fill:#e0e7ff,stroke:#4f46e5,color:#312e81
+```
+
+## Learning Roadmap
+
+| Day   | Learning Area                       | Key Technologies                         |
+| ----- | ----------------------------------- | ---------------------------------------- |
+| Day 1 | Python and LLM Fundamentals         | Python, AsyncIO, APIs, Gemini            |
+| Day 2 | LLM Concepts and Prompt Engineering | LLM, Prompt Engineering                  |
+| Day 3 | Embeddings and RAG                  | ChromaDB, Embeddings, Vector Search      |
+| Day 4 | AI Agents and Evaluation            | Tool Calling, Agent Workflow, Evaluation |
+| Day 5 | Capstone and Deployment             | FastAPI, Gemini, Docker, Langfuse        |
+
+---
 
 ## Technology Stack
 
-| Category | Technologies |
-|---|---|
-| Programming Language | Python 3.12 |
-| LLM Provider | Google Gemini |
-| AI Integration | Google GenAI SDK |
-| Data Validation | Pydantic |
-| HTTP Communication | HTTPX |
-| Asynchronous Programming | Asyncio |
-| Agent Development | Gemini Function Calling |
-| Tool Integration | Python Functions |
-| AI Protocol | Model Context Protocol (MCP) |
-| MCP Server | Filesystem MCP Server |
-| MCP Transport | STDIO |
-| Runtime | Node.js and npm |
-| Version Control | Git |
-| Repository Hosting | GitHub |
+| Category         | Technologies                   |
+| ---------------- | ------------------------------ |
+| Programming      | Python 3.12                    |
+| LLM              | Google Gemini                  |
+| AI Integration   | Google GenAI SDK               |
+| Backend API      | FastAPI                        |
+| Vector Database  | ChromaDB                       |
+| AI Architecture  | Retrieval-Augmented Generation |
+| Observability    | Langfuse                       |
+| Containerization | Docker                         |
+| API Server       | Uvicorn                        |
+| Version Control  | Git, GitHub                    |
+| API Testing      | cURL, Swagger UI               |
+
+---
+
+## Day-wise Learning Details
+
+### Day 1 – Python and LLM Fundamentals
+
+**Focus:** Building Python programming and API integration foundations.
+
+- Python fundamentals and programming concepts
+- Functions and data handling
+- AsyncIO and asynchronous programming
+- HTTP requests and REST API integration
+- Gemini API configuration and testing
+
+### Day 2 – LLM Concepts and Prompt Engineering
+
+**Focus:** Understanding Large Language Models and communicating effectively with them.
+
+- Introduction to Large Language Models
+- Prompt engineering fundamentals
+- LLM API integration
+- Model responses and token usage
+
+### Day 3 – Embeddings and RAG
+
+**Focus:** Building knowledge retrieval capabilities using vector databases.
+
+- Text embeddings
+- Vector database fundamentals
+- ChromaDB collection management
+- Similarity search
+- Document retrieval
+- Retrieval-Augmented Generation
+
+### Day 4 – AI Agents and Evaluation
+
+**Focus:** Building tool-enabled AI workflows and understanding evaluation.
+
+- AI Agent fundamentals
+- Tool calling
+- Agent workflow
+- LLM response evaluation
+- Evaluation metrics and result analysis
+
+### Day 5 – Capstone Project and Deployment
+
+**Focus:** Developing and containerizing an end-to-end AI application.
+
+- Document Q&A using RAG
+- ChromaDB vector retrieval
+- Gemini-powered answer generation
+- Calculator tool integration
+- Structured API responses with sources
+- Langfuse observability
+- FastAPI application development
+- Docker image creation
+- Docker Hub publishing
+
+---
+
+# Capstone Project – Document Q&A Agent
+
+## Project Description
+
+The Document Q&A Agent is an AI-powered application that answers user questions using information retrieved from a document knowledge base.
+
+It combines ChromaDB for vector-based retrieval and Google Gemini for answer generation.
+
+The application also supports calculator tool execution, structured API responses, and LLM observability through Langfuse.
+
+## Application Architecture
+
+```mermaid
+flowchart TB
+    U["User"] --> API["FastAPI Application"]
+
+    API --> ROUTER{"API Router"}
+
+    ROUTER -->|"POST /ask"| RAG["RAG Pipeline"]
+    ROUTER -->|"POST /calculate"| CALC["Calculator Tool"]
+    ROUTER -->|"GET /health"| HEALTH["Health Check"]
+
+    subgraph RAGFLOW["Retrieval-Augmented Generation"]
+        RAG --> EMB["Query Embedding"]
+        EMB --> DB[("ChromaDB Vector Database")]
+        DB --> RET["Relevant Document Chunks"]
+        RET --> PROMPT["Context + User Question"]
+        PROMPT --> GEM["Google Gemini LLM"]
+        GEM --> ANSWER["Generated Answer + Sources"]
+    end
+
+    subgraph TOOLS["Tool Execution"]
+        CALC --> LLMTOOL["Gemini Tool Calling"]
+        LLMTOOL --> EXEC["Calculator Execution"]
+        EXEC --> RESULT["Calculation Result"]
+    end
+
+    ANSWER --> RESP["Structured API Response"]
+    RESULT --> RESP
+    HEALTH --> STATUS["Application Status"]
+
+    API -.-> LF["Langfuse Observability"]
+```
+
+## How RAG Works
+
+1. User submits a question through the `/ask` endpoint.
+2. The application converts the query into an embedding.
+3. ChromaDB searches for relevant document chunks.
+4. Retrieved context is passed to Gemini.
+5. Gemini generates an answer based on the retrieved context.
+6. The API returns the answer with source references.
+
+## API Endpoints
+
+| Method | Endpoint     | Purpose                  |
+| ------ | ------------ | ------------------------ |
+| GET    | `/health`    | Check application health |
+| POST   | `/ask`       | Ask questions using RAG  |
+| POST   | `/calculate` | Execute calculator tool  |
+
+### 1. Health Check
+
+```bash
+curl http://localhost:8000/health
+```
+
+### 2. Document Q&A
+
+```bash
+curl -X POST http://localhost:8000/ask \
+  -H "Content-Type: application/json" \
+  -d '{"question":"Why does a Kubernetes pod enter CrashLoopBackOff?"}'
+```
+
+### 3. Calculator Tool
+
+```bash
+curl -X POST http://localhost:8000/calculate \
+  -H "Content-Type: application/json" \
+  -d '{"question":"What is 250 multiplied by 4?"}'
+```
+
+Interactive API documentation:
+
+`http://localhost:8000/docs`
+
+---
+
+## Docker Deployment
+
+The application is containerized using Docker to provide a consistent runtime environment.
+
+### Build Docker Image
+
+```bash
+docker build -f Day-5/Dockerfile -t document-qa-agent:v1 .
+```
+
+### Run Docker Container
+
+```bash
+docker run -d \
+  --name document-qa-container \
+  -p 8000:8000 \
+  --env-file .env \
+  document-qa-agent:v1
+```
+
+### Verify Container
+
+```bash
+docker ps
+```
+
+### Published Docker Image
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Docker%20Hub-Published-2496ED?logo=docker&logoColor=white](https://img.shields.io/badge/Docker%20Hub-Published-2496ED?logo=docker\&logoColor=white)" />
+\</p>
+
+**Repository:** `ujawalprince/document-qa-agent`
+
+**Tag:** `v1`
+
+```bash
+docker pull ujawalprince/document-qa-agent:v1
+```
+
+[View Docker Hub Repository](https://hub.docker.com/r/ujawalprince/document-qa-agent)
+
+---
+
+## Observability – Langfuse
+
+Langfuse is integrated to provide observability into LLM operations.
+
+The implementation includes tracing for:
+
+- Document retrieval
+- Gemini answer generation
+- LLM input and output
+- Generation latency and token usage, where available
+
+---
+
+## Testing and Validation
+
+The following tests were successfully executed inside the Docker container.
+
+| Test Case                    | Result |
+| ---------------------------- | ------ |
+| FastAPI application startup  | Passed |
+| Docker container startup     | Passed |
+| Health API                   | Passed |
+| ChromaDB document retrieval  | Passed |
+| Gemini answer generation     | Passed |
+| RAG API response             | Passed |
+| Source reference in response | Passed |
+| Calculator tool execution    | Passed |
+| Docker Hub image publishing  | Passed |
+
+### Sample RAG Output
+
+**Question:** Why does a Kubernetes pod enter CrashLoopBackOff?
+
+**Answer:** A Kubernetes pod enters CrashLoopBackOff when a container repeatedly starts and crashes.
+
+**Source:** `chunk_0`
+
+### Sample Calculator Output
+
+**Question:** What is 250 multiplied by 4?
+
+**Answer:** 1,000
+
+**Tool Used:** Calculator
+
+---
 
 ## Repository Structure
 
 ```text
-AI-Engineering-Project/
+AI-Operations-L0/
 │
 ├── Day-1/
-│   ├── README.md
-│   ├── gemini_test.py
-│   ├── llm_client.py
-│   ├── prerequisite_test.py
-│   ├── prompt_comparison.py
-│   ├── test_llm_client.py
-│   └── ticket_classifier.py
+│   └── Python and LLM Fundamentals
 │
 ├── Day-2/
-│   ├── README.md
-│   ├── agent_loop.py
-│   ├── day2_tools.py
-│   └── mcp_client.py
+│   └── LLM Concepts and Prompt Engineering
 │
+├── Day-3/
+│   └── Embeddings and RAG
+│
+├── Day-4/
+│   └── AI Agents and Evaluation
+│
+├── Day-5/
+│   ├── app.py
+│   ├── Dockerfile
+│   ├── requirements.txt
+│   └── README.md
+│
+├── .dockerignore
 ├── .gitignore
 └── README.md
 ```
 
-## Learning Roadmap and Progress
+## Security and Configuration
 
-| Day | Learning Area | Status |
-|---|---|---|
-| Day 1 | LLM Fundamentals, Gemini API, Prompt Engineering, Structured Output | Completed |
-| Day 2 | Function Calling, AI Agents, Agent Loop, MCP Integration | Completed |
-| Day 3 | Next learning module from the study guide | Pending |
-| Day 4 | Next learning module from the study guide | Pending |
-| Day 5 | Capstone Project and final implementation | Pending |
+API credentials are maintained through environment variables.
 
-## Day-wise Documentation
+The `.env` file is excluded from Git using `.gitignore` and Docker build context using `.dockerignore`.
 
-### Day 1 – LLM Fundamentals and Prompt Engineering
+Never expose API keys, tokens, or other sensitive credentials in source code or public repositories.
 
-**Objective:** Understand LLM fundamentals and build Python applications using the Gemini API.
+---
 
-Topics covered:
-- LLM fundamentals.
-- Gemini API integration.
-- Input and output token usage.
-- Token-based cost estimation.
-- Reusable LLM client.
-- Retry and timeout handling.
-- Prompt Engineering.
-- Structured output using Pydantic.
-- Ticket classification and consistency testing.
+## Key Learning Outcomes
 
-Implementation files:
-- `gemini_test.py`
-- `llm_client.py`
-- `test_llm_client.py`
-- `prerequisite_test.py`
-- `prompt_comparison.py`
-- `ticket_classifier.py`
+By completing this learning journey, I gained practical exposure to:
 
-**Detailed documentation:** [Day 1 – Complete Guide](Day-1/README.md)
+- Python programming and asynchronous operations
+- LLM fundamentals and prompt engineering
+- Gemini API integration
+- Text embeddings and vector databases
+- Retrieval-Augmented Generation
+- AI Agent workflows and tool calling
+- LLM evaluation concepts
+- Langfuse observability
+- FastAPI and REST API development
+- Docker containerization
+- Docker Hub image publishing
+- Git and GitHub version control
 
-### Day 2 – AI Agents, Tool Calling and MCP
+---
 
-**Objective:** Understand how LLM applications interact with external tools and implement a basic AI Agent and MCP Client.
+## Final Outcome
 
-Topics covered:
-- LLM limitations.
-- Function Calling.
-- Tool descriptions and parameters.
-- AI Agent fundamentals.
-- Agent Loop implementation.
-- Maximum step count and stop conditions.
-- MCP architecture.
-- MCP Host, Client and Server.
-- STDIO communication.
-- Filesystem MCP Server integration.
-- MCP tool discovery and execution.
+The 5-Day AI Engineering Learning Journey demonstrates the progression from foundational programming concepts to building and deploying an AI-powered application.
 
-Implementation files:
-- `day2_tools.py`
-- `agent_loop.py`
-- `mcp_client.py`
+The final capstone brings together RAG, LLM integration, tool execution, observability, API development, and containerization in one practical project.
 
-**Detailed documentation:** [Day 2 – Complete Guide](Day-2/README.md)
+\<p align="center">
+&#x20; \<b>Learning → Building → Testing → Deploying\</b>
+\</p>
 
-## Overall Architecture
-
-The project progresses through two practical areas:
-
-### 1. LLM Application Workflow
-
-```text
-User Input
-    |
-    v
-Python Application
-    |
-    v
-Prompt Engineering
-    |
-    v
-Gemini API
-    |
-    v
-LLM Response
-    |
-    v
-Response Processing
-    |
-    v
-Pydantic Validation
-    |
-    v
-Structured Output
-```
-
-### 2. AI Agent and Tool Calling Workflow
-
-```text
-User Request
-     |
-     v
-  Gemini LLM
-     |
-     v
-  Tool Selection
-     |
-     v
-Python Application
-     |
-     v
-  Tool Execution
-     |
-     v
-  Tool Result
-     |
-     v
-  Gemini LLM
-     |
-     v
- Final Response
-```
-
-### 3. MCP Integration Workflow
-
-```text
-Python Application (Host)
-          |
-          v
-      MCP Client
-          |
-          v
-    STDIO Connection
-          |
-          v
-Filesystem MCP Server
-          |
-          v
-     MCP Tools
-          |
-          v
-    Tool Results
-```
-
-**Implementation note:** The Gemini AI Agent and filesystem MCP Client are separate practical exercises at this stage. They have not yet been combined into one integrated application.
-
-## Key Practical Achievements
-
-### Day 1
-- Successfully connected Python to the Gemini API.
-- Retrieved input and output token usage.
-- Implemented token-based cost estimation.
-- Developed a reusable LLM client.
-- Implemented retry and timeout handling.
-- Compared different prompt styles.
-- Built a ticket classifier using structured output.
-- Tested the expected schema across 20 executions.
-
-### Day 2
-- Created calculator and order-status Python tools.
-- Implemented Gemini Function Calling.
-- Built a basic Agent Loop without an agent framework.
-- Added maximum step control.
-- Tested tool description quality.
-- Connected a Python MCP Client to a filesystem MCP Server.
-- Discovered and successfully executed MCP filesystem tools.
-- Used read-only mode for filesystem access.
-
-## Environment Setup
-
-### Prerequisites
-
-- Python 3.12
-- Node.js and npm
-- Git
-- Google Gemini API key
-- VS Code or another Python development environment
-- WSL Ubuntu (used for this project)
-
-### Step 1: Clone the Repository
-
-```bash
-git clone https://github.com/ujjawalprince/AI-Engineering-Project.git
-
-cd AI-Engineering-Project
-```
-
-### Step 2: Create a Virtual Environment
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### Step 3: Install Dependencies
-
-```bash
-pip install google-genai pydantic httpx "mcp[cli]"
-```
-
-### Step 4: Configure Gemini API Key
-
-```bash
-export GEMINI_API_KEY="your_api_key"
-```
-
-Do not commit API keys, passwords, or other secrets to GitHub.
-
-### Step 5: Run the Exercises
-
-Day 1:
-
-```bash
-cd Day-1
-python gemini_test.py
-```
-
-Day 2:
-
-```bash
-cd Day-2
-python agent_loop.py
-python mcp_client.py
-```
-
-## Engineering Practices Followed
-
-- Modular Python code organization.
-- Environment variables for API credentials.
-- Reusable application components.
-- Structured response validation.
-- Error handling and retry logic.
-- Maximum execution limits for agents.
-- Read-only filesystem MCP access.
-- Git-based version control.
-- Day-wise technical documentation.
-
-## Future Learning and Capstone
-
-The remaining days will follow the original self-study guide.
-
-The final objective is to complete the capstone project by applying the concepts learned throughout the five-day program.
-
-## Repository
-
-GitHub: [AI Engineering Project](https://github.com/ujjawalprince/AI-Engineering-Project)
-
-## Author
-
-**AI Engineering – Practical Learning and Implementation**
-
-This repository represents hands-on learning, experimentation, implementation, and technical documentation of AI Engineering concepts.
-
-## Project Status
-
-**Day 1: Completed**
-
-**Day 2: Completed**
-
-**Day 3–5: In Progress / Planned**
 
